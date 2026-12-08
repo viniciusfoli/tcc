@@ -1,0 +1,25 @@
+{
+  "name": "Grounding DINO base ft_tuned_150ep [desc]",
+  "map50": 0.922662079334259,
+  "map50_95": 0.5659729838371277,
+  "map50_95_per_class": {
+    "Globe Valve": 0.6010484099388123,
+    "Sphere Valve L": 0.6065365672111511,
+    "Sphere Valve S": 0.4903339445590973
+  },
+  "precision": 0.9097127222982216,
+  "recall": 0.8514724711907811,
+  "f1": 0.8796296296296297,
+  "best_f1_threshold": 0.45,
+  "latency_ms_mean": 84.34006339433034,
+  "latency_ms_p95": 106.72624520666432,
+  "fps": 11.856761303634777,
+  "params_millions": 232.315264,
+  "peak_vram_mb": 2198.8291015625,
+  "prompt": "globe valve . large ball valve with blue lever . small ball valve with blue lever .",
+  "resolution": [
+    800,
+    1333
+  ],
+  "device": "cuda"
+}

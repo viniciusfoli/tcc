@@ -1,0 +1,25 @@
+{
+  "name": "Grounding DINO base zero-shot [desc]",
+  "map50": 0.11989781260490417,
+  "map50_95": 0.060802798718214035,
+  "map50_95_per_class": {
+    "Globe Valve": 0.04182564839720726,
+    "Sphere Valve L": 0.03162483125925064,
+    "Sphere Valve S": 0.10895790904760361
+  },
+  "precision": 0.18543689320388348,
+  "recall": 0.24455825864276567,
+  "f1": 0.2109331860850359,
+  "best_f1_threshold": 0.25,
+  "latency_ms_mean": 87.57876316554056,
+  "latency_ms_p95": 109.62940554891247,
+  "fps": 11.418293246615155,
+  "params_millions": 232.315264,
+  "peak_vram_mb": 2198.8291015625,
+  "prompt": "globe valve . large ball valve with blue lever . small ball valve with blue lever .",
+  "resolution": [
+    800,
+    1333
+  ],
+  "device": "cuda"
+}

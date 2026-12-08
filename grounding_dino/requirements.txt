@@ -1,0 +1,15 @@
+# Instale o torch/torchvision ANTES, com a versão certa para a CUDA da máquina:
+#   https://pytorch.org/get-started/locally/
+# Depois: pip install -r requirements.txt
+transformers>=4.45
+accelerate
+torchmetrics
+pycocotools
+pillow<13
+numpy
+matplotlib
+opencv-python
+ultralytics
+huggingface_hub
+jupyterlab
+scipy

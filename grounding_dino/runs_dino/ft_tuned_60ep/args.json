@@ -1,0 +1,23 @@
+{
+ "data": "data",
+ "prompt_set": "desc",
+ "epochs": 60,
+ "batch": 2,
+ "accum": 8,
+ "lr": 3e-05,
+ "lr_backbone": 1e-05,
+ "freeze_backbone": false,
+ "short_edge": 800,
+ "long_edge": 1333,
+ "eval_every": 2,
+ "patience": 10,
+ "no_amp": false,
+ "out": "runs_dino/ft_tuned_60ep",
+ "seed": 0,
+ "workers": 2,
+ "init": null,
+ "scratch": false,
+ "train_frac": 1.0,
+ "frac_seed": 0,
+ "save_last": true
+}

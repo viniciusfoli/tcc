@@ -1,0 +1,25 @@
+{
+  "name": "Grounding DINO base scratch_red30_colab [desc]",
+  "map50": 0.00043252960313111544,
+  "map50_95": 4.4337175495456904e-05,
+  "map50_95_per_class": {
+    "Globe Valve": 0.0,
+    "Sphere Valve L": 0.00011001100210705772,
+    "Sphere Valve S": 2.3000520741334185e-05
+  },
+  "precision": 0.01282051282051282,
+  "recall": 0.0012804097311139564,
+  "f1": 0.0023282887077997667,
+  "best_f1_threshold": 0.1,
+  "latency_ms_mean": 72.61858507289942,
+  "latency_ms_p95": 90.50066185445746,
+  "fps": 13.770579514818868,
+  "params_millions": 232.315264,
+  "peak_vram_mb": 1846.98828125,
+  "prompt": "globe valve . large ball valve with blue lever . small ball valve with blue lever .",
+  "resolution": [
+    640,
+    1138
+  ],
+  "device": "cuda"
+}
