@@ -63,3 +63,13 @@ python plot_run.py runs_dino/ft_tuned_150ep
 ## Modelo treinado
 
 O checkpoint `ft_tuned_150ep/best` (~1 GB) não está no repositório. Link: _(preencher: Release, Hugging Face Hub ou Drive)_.
+
+---
+
+## Modelos, Pesos e Módulos Complementares
+
+Para manter o repositório leve e compatível com os limites do GitHub, os pesos treinados e os módulos executados em nuvem (Google Colab) estão hospedados externamente:
+
+* **Grounding DINO — Pesos Treinados (150 épocas):** [Baixar `best_150ep.tar.gz` via GitHub Releases](https://github.com/viniciusfoli/tcc/releases/tag/v1.0-best)
+* **Depth Anything (Google Colab / Drive):** [Acessar pasta `Depth_Anything`](https://drive.google.com/drive/folders/1Kfan4IqWupnGaOpcBpkDRFJiZbfxybJy?usp=sharing)
+* **FoundationPose (Google Colab / Drive):** [Acessar pasta `FoundationPose_Arquivos`](https://drive.google.com/drive/folders/1lXU37EEmUvhqYxxdtnm4QMQgkB-oZ0Ed?usp=sharing)
